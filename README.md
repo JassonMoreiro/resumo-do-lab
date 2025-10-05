@@ -1,2 +1,3 @@
 # resumo-do-lab
 Este repositório contém o resumo das lições aprendidas durante o desenvolvimento do lab na DIO
+Este módulo apresenta os conceitos fundamentais da computação em nuvem, explicando como os recursos de TI, como servidores, armazenamento e bancos de dados, podem ser disponibilizados pela internet de forma escalável e sob demanda. O curso mostra como criar uma conta gratuita no Microsoft Azure e aborda os principais modelos de nuvem — pública, privada e híbrida — destacando suas diferenças, vantagens e aplicações. Também é feita uma comparação entre os modelos de investimento CapEx (gastos de capital) e OpEx (gastos operacionais), mostrando como a nuvem permite mais flexibilidade e economia.
